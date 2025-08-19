@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+    <input type="text" placeholder="Usernmae"><br>
+    <input type="password" placeholder="password" ><br>
+    <button type="submit" id="button">Submit</button>
+    </form>
+    <script>
+        
+          let btn= document.getElementById("button")
+          console.log(btn);
+          btn.addEventListener("mouseover",()=>{
+          let text= document.getElementsByTagName("input")[0].value.trim();
+         let password= document.getElementsByTagName("input")[1].value.trim();
+         if(!text||!password){
+            let x=Math.random() * 200;
+            let y=Math.random() * 200;
+     btn.style.transform=`translate(${x}px,${y}px)`
+    };
+         
+            
+            
+});
+    </script>
+</body>
+</html>

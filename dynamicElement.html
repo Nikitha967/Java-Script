@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        // let ele = document.createElement("h1");
+        // document.body.appendChild(ele)
+        // // document.getElementById("container").appendChild(ele);
+        // ele.textContent="i am created by js";
+        // // ele.setAttribute("class","demo")
+        // ele.className="demo";
+        //  // ele.setAttribute("id","item")
+        // ele.id="item";
+        let ele=document.createElement("div");
+        document.body.appendChild(ele)
+        ele.className="jspiders";
+        ele.id="container";
+let con= document.getElementById("container");
+        let eh1=document.createElement("h1");
+       con.appendChild(eh1)
+        eh1.textContent="welcome To Jspiders";
+
+        let p1=document.createElement("p");
+        con.appendChild(p1)
+           p1.innerHTML="we teach <i>java</i> fulll stack and <i>python</i> full stack";
+
+           let btn=document.createElement("button");
+        con.appendChild(btn)
+           btn.textContent="Enroll";
+           btn.style.cssText=`background:lightgrey;
+                              color:white;
+                              text-Align:center;
+                              padding:10px;
+                              border-radius:5px;`;                 
+    </script>
+</body>
+</html>

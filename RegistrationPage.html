@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Registration Page</h1>
+    <form action="">
+        <input type="text" placeholder="enter your name" id="name"><br>
+        <input type="text" placeholder="enter your username" id="username"><br>
+        <input type="email" placeholder="enter your email" id="email"><br>
+        <input type="password" placeholder="enter your password" id="password"><br>
+        <button id="btn-submit">Registration</button><br>
+        <p><a href="./loginPage.html">alreadyhaveanaccount</a></p>
+    </form>
+    <script>
+        let btn =document.getElementById("btn-submit");
+        btn.addEventListener("click", e=>{
+            e.preventDefault();
+            // console.log("button got clicked");
+            let name =document.getElementById("name").value;
+            let username =document.getElementById("username").value;
+            let email =document.getElementById("email").value;
+            let password =document.getElementById("password").value;
+              console.log(name,username,password,email);
+               localStorage.setItem("names",name);
+              localStorage.setItem("usernames",username);
+               localStorage.setItem("emails",email)
+              localStorage.setItem("passwords",password);
+
+              
+        });
+    </script>
+</body>
+</html>

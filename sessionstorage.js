@@ -1,0 +1,4 @@
+
+
+
+sessionStorage.setItem("name","Vanaja")
